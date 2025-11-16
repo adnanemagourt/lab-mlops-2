@@ -1,0 +1,22 @@
+artifact_path: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/713057256722111276/models/m-ee556924c5794147ae6d16b4b46f3ff6/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.10.19
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.6.0
+model_id: m-ee556924c5794147ae6d16b4b46f3ff6
+model_size_bytes: 205338
+model_uuid: m-ee556924c5794147ae6d16b4b46f3ff6
+prompts: null
+run_id: 0efaec71563d411a8abafc969f7918c2
+utc_time_created: '2025-11-16 19:52:59.187046'

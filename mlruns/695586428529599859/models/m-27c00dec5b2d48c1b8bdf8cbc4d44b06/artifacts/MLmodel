@@ -1,0 +1,22 @@
+artifact_path: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/695586428529599859/models/m-27c00dec5b2d48c1b8bdf8cbc4d44b06/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.5.1
+model_id: m-27c00dec5b2d48c1b8bdf8cbc4d44b06
+model_size_bytes: 925
+model_uuid: m-27c00dec5b2d48c1b8bdf8cbc4d44b06
+prompts: null
+run_id: c4f65e32d4d34a0ebb6c8962184f9462
+utc_time_created: '2025-11-16 16:38:12.760786'

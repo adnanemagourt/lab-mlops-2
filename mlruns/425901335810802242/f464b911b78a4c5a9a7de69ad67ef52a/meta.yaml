@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/425901335810802242/f464b911b78a4c5a9a7de69ad67ef52a/artifacts
+end_time: 1763313015823
+entry_point_name: ''
+experiment_id: '425901335810802242'
+lifecycle_stage: active
+run_id: f464b911b78a4c5a9a7de69ad67ef52a
+run_name: dashing-yak-463
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763313012306
+status: 3
+tags: []
+user_id: Adnane

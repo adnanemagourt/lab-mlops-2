@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/914030192055038700/d5c929bf15554e0b82a6f598a6f8c323/artifacts
+end_time: 1763320308295
+entry_point_name: ''
+experiment_id: '914030192055038700'
+lifecycle_stage: active
+run_id: d5c929bf15554e0b82a6f598a6f8c323
+run_name: mercurial-bee-125
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763320304691
+status: 3
+tags: []
+user_id: Adnane

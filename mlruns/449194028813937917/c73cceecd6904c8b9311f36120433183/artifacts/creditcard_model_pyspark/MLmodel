@@ -1,0 +1,21 @@
+artifact_path: creditcard_model_pyspark
+flavors:
+  python_function:
+    data: sparkml
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.spark
+    python_version: 3.10.19
+  spark:
+    code: null
+    model_class: pyspark.ml.pipeline.PipelineModel
+    model_data: sparkml
+    pyspark_version: 4.0.1
+mlflow_version: 3.6.0
+model_id: null
+model_size_bytes: 5905
+model_uuid: 6f41d8284ca9432597f4136102a8086a
+prompts: null
+run_id: c73cceecd6904c8b9311f36120433183
+utc_time_created: '2025-11-16 21:53:25.534367'

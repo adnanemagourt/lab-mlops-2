@@ -1,0 +1,10 @@
+artifact_location: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/695586428529599859/models/m-b00247baaf224465a9121b7c8f22c27e/artifacts
+creation_timestamp: 1763311085478
+experiment_id: '695586428529599859'
+last_updated_timestamp: 1763311088769
+model_id: m-b00247baaf224465a9121b7c8f22c27e
+model_type: null
+name: anom_weight_5_fold_2
+source_run_id: ebdaa8866df5451ba7c971be6c5783c7
+status: 2
+status_message: null

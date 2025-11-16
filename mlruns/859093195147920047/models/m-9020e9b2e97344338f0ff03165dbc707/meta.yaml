@@ -1,0 +1,10 @@
+artifact_location: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/859093195147920047/models/m-9020e9b2e97344338f0ff03165dbc707/artifacts
+creation_timestamp: 1763314524806
+experiment_id: '859093195147920047'
+last_updated_timestamp: 1763314531295
+model_id: m-9020e9b2e97344338f0ff03165dbc707
+model_type: null
+name: logistic_regression_model
+source_run_id: e7501eaf8a3245bc82097d3b60557ef7
+status: 2
+status_message: null

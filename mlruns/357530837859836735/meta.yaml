@@ -1,0 +1,6 @@
+artifact_location: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/357530837859836735
+creation_time: 1763315725188
+experiment_id: '357530837859836735'
+last_update_time: 1763315725188
+lifecycle_stage: active
+name: iris_hyperparameter_tuning_broad

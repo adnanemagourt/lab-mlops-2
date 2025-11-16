@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/425901335810802242/70a8e2ec59f24cbb8fd5e4904c8abf42/artifacts
+end_time: 1763312964269
+entry_point_name: ''
+experiment_id: '425901335810802242'
+lifecycle_stage: active
+run_id: 70a8e2ec59f24cbb8fd5e4904c8abf42
+run_name: big-hog-940
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312960552
+status: 3
+tags: []
+user_id: Adnane

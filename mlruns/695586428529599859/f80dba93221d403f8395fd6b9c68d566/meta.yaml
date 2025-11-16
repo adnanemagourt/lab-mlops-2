@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/695586428529599859/f80dba93221d403f8395fd6b9c68d566/artifacts
+end_time: 1763311067777
+entry_point_name: ''
+experiment_id: '695586428529599859'
+lifecycle_stage: active
+run_id: f80dba93221d403f8395fd6b9c68d566
+run_name: dashing-quail-120
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311064117
+status: 3
+tags: []
+user_id: Adnane

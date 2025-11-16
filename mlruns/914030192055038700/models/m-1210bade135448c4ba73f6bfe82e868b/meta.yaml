@@ -1,0 +1,10 @@
+artifact_location: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/914030192055038700/models/m-1210bade135448c4ba73f6bfe82e868b/artifacts
+creation_timestamp: 1763320311891
+experiment_id: '914030192055038700'
+last_updated_timestamp: 1763320315274
+model_id: m-1210bade135448c4ba73f6bfe82e868b
+model_type: null
+name: C_0_5_fold_5
+source_run_id: 9c2ee68a51184f7d9bfc9fd4c25e525c
+status: 2
+status_message: null

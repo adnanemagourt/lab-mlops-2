@@ -1,0 +1,10 @@
+artifact_location: file:///d:/OneDrive%20-%20Universit%C3%A9%20Mohammed%20VI%20Polytechnique/..S5/MLOps/Assignments/Assignment2/Lab%20Folder%20MLOps/mlruns/742355057140541173/models/m-230b60c27c2e498fba73a6aab13f40f2/artifacts
+creation_timestamp: 1763309093057
+experiment_id: '742355057140541173'
+last_updated_timestamp: 1763309096488
+model_id: m-230b60c27c2e498fba73a6aab13f40f2
+model_type: null
+name: log_reg_model
+source_run_id: f61fc99a9dea4eb785c6c5bf62aad411
+status: 2
+status_message: null
